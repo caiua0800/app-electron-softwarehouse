@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "allowJs": false,
+    "strict": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    // 👇 AS NOSSAS CORREÇÕES ESTÃO AQUI 👇
+
+    // 1. Ensina o TypeScript sobre 'import.meta.env'
+    "types": ["vite/client"], 
+
+    // 2. Ensina o TypeScript sobre o alias '@/'
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src",
+    "electron.vite.config.ts"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
